@@ -1,4 +1,5 @@
 {
+  "name": "slides-tools",
   "private": true,
   "scripts": {
     "build:html": "marp ../slides.md --html -o ../dist/index.html",
